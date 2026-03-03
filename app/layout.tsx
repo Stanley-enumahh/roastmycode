@@ -14,8 +14,8 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yourdomain.com"), // change this
-  title: "roastmycode — Savage AI Code Roaster",
+  metadataBase: new URL("https://roastmycodenow.vercel.app/"), // change this
+  title: "roastmycode — Roast your code",
   description:
     "Paste your GitHub repo and let savage AI roast your code. Public repos only. Emotional damage guaranteed.",
 
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "🔥 roastmycode",
     description:
       "Think your code is clean? Paste your GitHub repo and find out.",
-    url: "https://yourdomain.com", // change this
+    url: "https://roastmycodenow.vercel.app/", // change this
     siteName: "roastmycode",
     images: [
       {
@@ -39,10 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "🔥 roastmycode",
-    description: "Paste your GitHub repo and let savage AI roast your code.",
+    title: " roastmycode",
+    description: "Paste your GitHub repo, let's see if it survives",
     images: ["/og-image.png"],
-    creator: "@yourhandle", // optional
   },
 
   icons: {
